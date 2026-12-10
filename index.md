@@ -16,4 +16,4 @@ Un viaje completo desde la extracción de datos hasta el modelado predictivo, ut
 ---
 
 *Juan Pablo López*  
-*Médico, próximamente ingeniero de sistemas con interés en temas como salud, inteligencia artificial, análisis de datos y otros temas relacionados.*
+*Médico e Ingeniero de sistemas, en formación posgradual como especialista en Inteligencia Artificial, con interés en temas como salud, inteligencia artificial, análisis de datos y otros relacionados.*
